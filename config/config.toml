@@ -107,6 +107,7 @@ builtin = "history-watch"
 "~/.config/nvim/lua/utils/keymaps.lua" = { mode = "track" }
 "~/.config/nvim/nvim-pack-lock.json" = { mode = "track" }
 "~/.config/nvim/queries/ruby/highlights.scm" = { mode = "track" }
+"~/.config/rex/init.lua" = { mode = "track" }
 "~/.config/ripgrep/config" = { mode = "track" }
 "~/.config/shell/env.sh" = { mode = "track" }
 "~/.config/zed/keymap.json" = { mode = "track" }

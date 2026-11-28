@@ -446,6 +446,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/rex/init.lua",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/ripgrep/config",
       "autosave": true,
       "encrypt": false,
