@@ -62,12 +62,6 @@
       "variants": []
     },
     {
-      "path": "home/.agents/skills/effect-standards/SKILL.md",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.bash_profile",
       "autosave": true,
       "encrypt": false,
