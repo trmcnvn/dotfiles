@@ -36,7 +36,6 @@ builtin = "history-watch"
 "~/.agents/AGENTS.md" = { mode = "track" }
 "~/.agents/skills/bro/SKILL.md" = { mode = "track" }
 "~/.agents/skills/effect-standards/SKILL.md" = { mode = "track" }
-"~/.agents/skills/herdr/SKILL.md" = { mode = "track" }
 "~/.bash_profile" = { mode = "track" }
 "~/.bashrc" = { mode = "track" }
 "~/.config/aerospace/aerospace.toml" = { mode = "track" }
