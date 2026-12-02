@@ -44,6 +44,12 @@
       "variants": []
     },
     {
+      "path": "config/tasks/workstation/setup-solo",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "config/tasks/workstation/update",
       "autosave": true,
       "encrypt": false,

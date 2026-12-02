@@ -55,6 +55,7 @@ builtin = "history-watch"
 "~/.config/mise/tasks/workstation/setup-host-defaults" = { mode = "track" }
 "~/.config/mise/tasks/workstation/setup-pi" = { mode = "track" }
 "~/.config/mise/tasks/workstation/setup-shell" = { mode = "track" }
+"~/.config/mise/tasks/workstation/setup-solo" = { mode = "track" }
 "~/.config/mise/tasks/workstation/update" = { mode = "track" }
 "~/.config/mpv/mpv.conf" = { mode = "track" }
 "~/.config/nushell/config.nu" = { mode = "track" }

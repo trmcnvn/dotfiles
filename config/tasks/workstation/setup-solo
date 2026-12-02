@@ -1,0 +1,12 @@
+#!/bin/sh
+#MISE description="Clone, build, and install Solo if not already installed"
+set -eu
+[ "$(uname -s)" = Darwin ] || exit 0
+SOLO_DIR="$HOME/Developer/solo"
+if [ ! -d "$SOLO_DIR" ]; then
+    mkdir -p "$(dirname "$SOLO_DIR")"
+    git clone https://github.com/trmcnvn/solo.git "$SOLO_DIR"
+fi
+if [ ! -d "/Applications/Solo.app" ]; then
+    "$SOLO_DIR/scripts/build-app.sh" --install
+fi
