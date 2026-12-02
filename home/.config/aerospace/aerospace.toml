@@ -3,7 +3,7 @@ config-version = 2
 persistent-workspaces = []
 
 # Start AeroSpace at login
-start-at-login = true
+start-at-login = false
 
 # Keep each workspace in the intended one-window-at-a-time layout.
 # The default below only affects newly created containers; repair live state too.
