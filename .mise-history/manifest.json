@@ -74,12 +74,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/aerospace/aerospace.toml",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/aerospace/hide-others.sh",
       "autosave": true,
       "encrypt": false,
