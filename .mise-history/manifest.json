@@ -440,6 +440,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/solo/config.json",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/zed/keymap.json",
       "autosave": true,
       "encrypt": false,

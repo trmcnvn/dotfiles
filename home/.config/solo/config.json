@@ -1,0 +1,43 @@
+{
+  "displayProfiles" : [
+    {
+      "minWidth" : 0,
+      "name" : "default"
+    }
+  ],
+  "enabled" : true,
+  "floatApps" : [
+    "com.dmitrynikolaev.numi",
+    "com.apple.calculator"
+  ],
+  "hideOtherApps" : true,
+  "ignoreApps" : [
+    "com.apple.SecurityAgent",
+    "com.apple.CoreServicesUIAgent",
+    "com.apple.UserNotificationCenter",
+    "com.apple.Spotlight",
+    "com.apple.notificationcenterui",
+    "com.apple.controlcenter",
+    "com.apple.dock",
+    "com.apple.WindowManager",
+    "com.apple.loginwindow",
+    "com.raycast.macos",
+    "com.1password.1password-launcher",
+    "com.agilebits.onepassword7-helper",
+    "com.1password.browser-support"
+  ],
+  "manageApps" : [
+
+  ],
+  "minExpansionRatio" : 0.85,
+  "padAllStandardWindowsOfFocusedApp" : true,
+  "padding" : {
+    "bottom" : 20,
+    "left" : 20,
+    "right" : 20,
+    "top" : 20
+  },
+  "windowRules" : [
+
+  ]
+}

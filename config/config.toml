@@ -106,6 +106,7 @@ builtin = "history-watch"
 "~/.config/rex/init.lua" = { mode = "track" }
 "~/.config/ripgrep/config" = { mode = "track" }
 "~/.config/shell/env.sh" = { mode = "track" }
+"~/.config/solo/config.json" = { mode = "track" }
 "~/.config/zed/keymap.json" = { mode = "track" }
 "~/.config/zed/settings.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
