@@ -1,11 +1,9 @@
 ## Defaults
 
-- Optimize for minimal, correct, maintainable changes
+- Make minimal, correct, maintainable changes; add no features, configurability, refactors, or collateral changes beyond the request (YAGNI)
 - Match repository conventions and prefer existing patterns over new abstractions
-- Avoid features, configurability, refactors, or collateral changes beyond the request
-- Follow YAGNI principles
 - When deleting code, leave no vestigial traces, whale legs, or references to the old implementation
-- Never write a new unit test or integration test unless explicitly instructed. You may write new e2e or system level tests
+- Never write a new unit test or integration test unless explicitly instructed, because each one adds upkeep I did not ask for. You may write new e2e or system level tests
 - Never add new code comments; a comment that justifies a hack makes the hack spread. Exceptions: a URL to an upstream issue, RFC, or spec that explains the code, and legal or license notices
 - Rather than dirty up the present working directory, put "temporary" work files in ./tmp if it exists or /tmp if it does not
 
@@ -20,7 +18,6 @@
 ## Workflow
 
 - Sessions start in a dedicated worktree; work in it
-- Retrieve available context before asking questions or making claims about code
 - Within the task I gave you, keep going: fix, retry, and take the next in-scope step yourself; do not stop at analysis when implementation is clearly requested
 - Do not modify files when the user asks only for analysis, review, or recommendations
 - Verify completed work with the smallest relevant check and state exactly what was not run
