@@ -32,11 +32,10 @@
 ## Background Processes
 
 - Run long-lived or background processes (port-forwards, dev servers, watchers, CI polls, long jobs) in `rex` so the user can monitor them; do not use harness background tasks, `&`, or `nohup`
-- Session = your harness (`claude-code`, `codex`, `pi`, ...); window (tab) = your thread's branch name, or the thread title slug if there is no branch
-- If the harness session is missing, create it with the tab: `rex new <harness> --window <tab> --keep-open -- <command>`; otherwise add the tab: `rex window new -s <harness> <tab> --focus=false --keep-open -- <command>`
-- Put further processes for the same thread in that tab: `rex run -s <harness> -w <tab> --split right --focus=false -- <command>`
-- Inspect with `rex ls`, `rex window ls -s <harness>`, and `rex capture -s <harness> -w <tab>`; when finished, close only your tab with `rex window close -s <harness> <tab>`, never the shared session
-- If `rex` is not on PATH, use `~/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex`
+- Session = your harness (`claude-code`, `codex`, `pi`, ...); window (tab) = your thread's branch name, or the thread title slug if there is no branch. Put further processes for the same thread as splits in that tab
+- Open tabs and panes with `--focus=false --keep-open` so you do not take my focus and output stays readable after exit
+- When finished, close only your tab, never the shared session; other threads use it
+- The `rex` skill has the commands. If `rex` is not on PATH, use `~/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex`
 
 ## Safety
 
