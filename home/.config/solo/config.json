@@ -32,10 +32,10 @@
   "minExpansionRatio" : 0.85,
   "padAllStandardWindowsOfFocusedApp" : true,
   "padding" : {
-    "bottom" : 20,
-    "left" : 20,
-    "right" : 20,
-    "top" : 20
+    "bottom" : 16,
+    "left" : 16,
+    "right" : 16,
+    "top" : 16
   },
   "windowRules" : [
 
