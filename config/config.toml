@@ -13,7 +13,6 @@ aube = "latest"
 pitchfork = "latest"
 
 [settings]
-always_keep_download = false
 always_keep_install = false
 not_found_auto_install = true
 experimental = true
