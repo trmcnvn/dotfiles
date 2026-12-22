@@ -50,10 +50,12 @@ diff-formatter = ["difft", "--color=always", "$left", "$right"]
 "change_offset" = { bold = false }
 
 [git]
-sign-on-push = true
 private-commits = "description(glob:'wip:*') | description(glob:'WIP:*') | description(glob:'private:*') | description(exact:'')"
 write-change-id-header = true
 track-default-bookmark-on-clone = true
+
+[revsets]
+git-sign-on-push = "~signed() & mine()"
 
 [signing]
 backend = "ssh"
