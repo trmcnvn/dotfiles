@@ -7,7 +7,7 @@ def chevron [hex: string] {
     $"(ansi {fg: '#454758', bg: $hex})\u{e0b0}(ansi reset)(ansi {fg: $hex})\u{e0b0}(ansi reset) "
 }
 
-$env.PROMPT_COMMAND = {|| $"(ansi {fg: '#ffffff', bg: '#454758'})  (format-pwd) (ansi reset)" }
+$env.PROMPT_COMMAND = {|| $"(ansi {fg: '#ffffff', bg: '#454758'}) (format-pwd) (ansi reset)" }
 
 $env.PROMPT_COMMAND_RIGHT = {||
     $"(ansi {fg: '#ae8fe7'})(date now | format date '%a %b %e %T %:z')(ansi reset)"
